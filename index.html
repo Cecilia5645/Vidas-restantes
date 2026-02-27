@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vidas restantes</title>
+</head>
+<body>
+    <h1>Contador de vidas restantes</h1>
+    <label for="totalVidas">Total de vidas</label>
+<input type="nunber" id="totalVidas" value="15">
+<br><br>
+<label for="vidasPorBonus">vidas por bônus</label>
+<input type="number"id="vidasPorBonus" value="4">
+<br><br>
+<button onclick="calcularVidas()">Calcular</button>
+<p id="resultado"></p>
+<script>
+    function calcularVidas(){
+        const totalVidas=parseInt(document.getElementById("totalVidas").value);
+        const vidasPorBonus=parseInt(document.getElementById("vidasPorBonus").value);
+        const vidasRestantes=totalVidas%vidasPorBonus;
+        document.getElementById("resultado").innerText=`você tem ${vidasRestantes} vidas sobrando após os bônus`;
+    
+
+    }
+</script>
+</body>
+</html>
